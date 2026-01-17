@@ -1,0 +1,66 @@
+school,conference,song_name,writers,year,student_writer,official_song,contest,bpm,sec_duration,fight,number_fights,victory,win_won,victory_win_won,rah,nonsense,colors,men,opponents,spelling,trope_count,spotify_id
+Alabama,SEC,Yea Alabama,Lundy/Thorington,1926,No,Yes,No,132,52,Yes,2,Yes,Yes,Yes,No,No,Yes,Yes,Yes,No,8,mock_spotify_001
+Auburn,SEC,War Eagle,Al Stillman,1955,No,Yes,No,144,43,Yes,1,Yes,Yes,Yes,No,No,Yes,Yes,Yes,No,7,mock_spotify_002
+Georgia,SEC,Glory Glory,Unknown,1909,No,Yes,No,125,38,Yes,1,Yes,Yes,Yes,Yes,No,Yes,Yes,No,No,7,mock_spotify_003
+Florida,SEC,Orange and Blue,Unknown,1925,No,Yes,No,138,55,Yes,2,Yes,Yes,Yes,No,No,Yes,Yes,Yes,No,8,mock_spotify_004
+LSU,SEC,Fight for LSU,Weiss/Guilbeau,1935,No,Yes,No,148,45,Yes,3,Yes,Yes,Yes,No,No,Yes,Yes,Yes,No,9,mock_spotify_005
+Tennessee,SEC,Rocky Top,Bryant/House,1967,No,Yes,No,168,45,Yes,1,Yes,Yes,Yes,Yes,Yes,No,No,No,No,5,mock_spotify_006
+Texas A&M,SEC,Aggie War Hymn,J.V. Wilson,1921,Yes,Yes,No,132,58,Yes,2,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,10,mock_spotify_007
+Ole Miss,SEC,Forward Rebels,Unknown,1936,No,Yes,No,126,42,Yes,1,Yes,Yes,Yes,No,No,Yes,Yes,No,No,6,mock_spotify_008
+Mississippi State,SEC,Hail State,Unknown,1935,No,Yes,No,118,48,Yes,1,Yes,Yes,Yes,No,No,Yes,No,No,No,5,mock_spotify_009
+Arkansas,SEC,Arkansas Fight Song,Unknown,1913,No,Yes,No,142,50,Yes,2,Yes,Yes,Yes,Yes,No,Yes,Yes,No,No,7,mock_spotify_010
+South Carolina,SEC,The Fighting Gamecocks,Unknown,1968,No,Yes,No,134,44,Yes,2,Yes,Yes,Yes,No,No,Yes,Yes,No,No,7,mock_spotify_011
+Kentucky,SEC,On On U of K,Unknown,1922,No,Yes,No,128,40,Yes,1,Yes,Yes,Yes,No,No,Yes,Yes,No,No,6,mock_spotify_012
+Vanderbilt,SEC,Dynamite,Unknown,1924,No,Yes,No,156,35,Yes,1,Yes,Yes,Yes,Yes,No,No,No,No,No,4,mock_spotify_013
+Missouri,SEC,Fight Tiger,Unknown,1914,No,Yes,No,130,46,Yes,2,Yes,Yes,Yes,No,No,Yes,Yes,Yes,No,8,mock_spotify_014
+Ohio State,Big Ten,Across the Field,W.A. Dougherty,1915,No,Yes,No,136,45,Yes,2,Yes,Yes,Yes,No,No,Yes,Yes,Yes,No,8,mock_spotify_015
+Michigan,Big Ten,The Victors,Louis Elbel,1898,Yes,Yes,No,140,68,Yes,3,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,No,10,mock_spotify_016
+Penn State,Big Ten,Fight On State,Unknown,1915,No,Yes,No,132,42,Yes,1,Yes,Yes,Yes,No,No,Yes,Yes,No,No,6,mock_spotify_017
+Wisconsin,Big Ten,On Wisconsin,Purdy/Beck,1909,No,Yes,No,138,55,Yes,2,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,8,mock_spotify_018
+Iowa,Big Ten,Iowa Fight Song,Law/Roe,1951,No,Yes,No,128,48,Yes,1,Yes,Yes,Yes,No,No,Yes,Yes,No,No,6,mock_spotify_019
+Nebraska,Big Ten,Hail Varsity,Oberle/Polos,1936,No,Yes,No,124,52,Yes,1,Yes,Yes,Yes,No,No,Yes,Yes,No,No,6,mock_spotify_020
+Minnesota,Big Ten,Minnesota Rouser,Ling/Sargent,1909,No,Yes,No,144,38,Yes,2,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,9,mock_spotify_021
+Illinois,Big Ten,Illinois Loyalty,Guild/Huff,1906,No,Yes,No,126,45,Yes,1,Yes,Yes,Yes,No,No,Yes,Yes,No,No,6,mock_spotify_022
+Northwestern,Big Ten,Go U Northwestern,Van Dyke/Morrison,1912,No,Yes,No,132,42,Yes,1,Yes,Yes,Yes,No,No,Yes,No,No,No,5,mock_spotify_023
+Purdue,Big Ten,Hail Purdue,Morrison/Morrow,1913,No,Yes,No,136,48,Yes,2,Yes,Yes,Yes,No,No,Yes,Yes,No,Yes,8,mock_spotify_024
+Indiana,Big Ten,Indiana Fight,Dunbar/Seward,1912,No,Yes,No,130,40,Yes,1,Yes,Yes,Yes,No,No,Yes,Yes,No,No,6,mock_spotify_025
+Michigan State,Big Ten,Victory for MSU,Lankey/Sarkisian,1915,No,Yes,No,138,45,Yes,2,Yes,Yes,Yes,No,No,Yes,Yes,No,No,7,mock_spotify_026
+Maryland,Big Ten,Victory Song,Unknown,1938,No,Yes,No,126,42,Yes,1,Yes,Yes,Yes,No,No,Yes,Yes,No,No,6,mock_spotify_027
+Rutgers,Big Ten,The Bells Must Ring,Unknown,1932,No,Yes,No,122,48,Yes,1,Yes,Yes,Yes,No,No,Yes,Yes,No,No,6,mock_spotify_028
+USC,Big Ten,Fight On,Shea/Goux,1922,No,Yes,No,156,35,Yes,2,Yes,Yes,Yes,No,No,Yes,Yes,Yes,No,8,mock_spotify_029
+UCLA,Big Ten,Mighty Bruins,Gordon/Cooper,1937,No,Yes,No,142,40,Yes,1,Yes,Yes,Yes,No,No,Yes,Yes,Yes,No,7,mock_spotify_030
+Oregon,Big Ten,Mighty Oregon,DeWitt Gilbert,1916,No,Yes,No,134,48,Yes,2,Yes,Yes,Yes,No,No,Yes,Yes,No,No,7,mock_spotify_031
+Washington,Big Ten,Bow Down to Washington,Loren Exley,1915,No,Yes,No,130,42,Yes,1,Yes,Yes,Yes,No,No,Yes,Yes,Yes,No,7,mock_spotify_032
+Texas,Big 12,Texas Fight,Marr/Slaughter,1906,No,Yes,No,152,38,Yes,3,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,Yes,11,mock_spotify_033
+Oklahoma,Big 12,Boomer Sooner,Arthur Alden,1905,No,Yes,Yes,164,45,Yes,2,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,Yes,11,mock_spotify_034
+Oklahoma State,Big 12,Ride Em Cowboys,Unknown,1930,No,Yes,No,138,42,Yes,1,Yes,Yes,Yes,No,No,Yes,Yes,No,No,6,mock_spotify_035
+Kansas,Big 12,I'm a Jayhawk,Baker/Bowles,1920,No,Yes,No,128,55,Yes,1,Yes,Yes,Yes,Yes,Yes,No,No,No,No,5,mock_spotify_036
+Kansas State,Big 12,Wildcat Victory,Keeler/Hanna,1927,No,Yes,No,134,40,Yes,1,Yes,Yes,Yes,No,No,Yes,Yes,No,No,6,mock_spotify_037
+Iowa State,Big 12,Iowa State Fights,Unknown,1930,No,Yes,No,132,45,Yes,2,Yes,Yes,Yes,No,No,Yes,Yes,No,No,7,mock_spotify_038
+Baylor,Big 12,Old Fight,Unknown,1929,No,Yes,No,126,48,Yes,1,Yes,Yes,Yes,No,No,Yes,Yes,No,No,6,mock_spotify_039
+TCU,Big 12,TCU Fight Song,Anderson/Waller,1928,No,Yes,No,144,42,Yes,2,Yes,Yes,Yes,No,No,Yes,Yes,No,No,7,mock_spotify_040
+West Virginia,Big 12,Hail West Virginia,Douthit/Hutchinson,1915,No,Yes,No,148,50,Yes,2,Yes,Yes,Yes,Yes,No,Yes,Yes,No,No,8,mock_spotify_041
+Cincinnati,Big 12,Cheer Cincinnati,Unknown,1939,No,Yes,No,130,44,Yes,1,Yes,Yes,Yes,Yes,No,Yes,Yes,No,No,7,mock_spotify_042
+Houston,Big 12,Cougar Fight Song,Unknown,1948,No,Yes,No,136,40,Yes,1,Yes,Yes,Yes,No,No,Yes,Yes,No,No,6,mock_spotify_043
+BYU,Big 12,Rise and Shout,Unknown,1965,No,Yes,No,140,48,Yes,1,Yes,Yes,Yes,Yes,No,Yes,Yes,No,No,7,mock_spotify_044
+UCF,Big 12,UCF Fanfare,Unknown,2007,No,Yes,No,128,38,Yes,1,Yes,Yes,Yes,No,No,Yes,Yes,No,No,6,mock_spotify_045
+Arizona,Big 12,Bear Down Arizona,Thornton/Kimble,1926,No,Yes,No,120,52,Yes,1,Yes,Yes,Yes,No,No,Yes,Yes,No,No,6,mock_spotify_046
+Arizona State,Big 12,Maroon and Gold,Unknown,1940,No,Yes,No,134,45,Yes,1,Yes,Yes,Yes,No,No,Yes,Yes,No,No,6,mock_spotify_047
+Colorado,Big 12,Fight CU,Morey/Goering,1938,No,Yes,No,138,40,Yes,2,Yes,Yes,Yes,No,No,Yes,Yes,No,No,7,mock_spotify_048
+Utah,Big 12,Utah Man,Unknown,1904,No,Yes,No,124,55,Yes,1,Yes,Yes,Yes,Yes,No,Yes,Yes,No,Yes,8,mock_spotify_049
+Clemson,ACC,Tiger Rag,DeCou/Russel,1942,No,Yes,No,172,32,Yes,2,Yes,Yes,Yes,No,No,Yes,Yes,Yes,No,8,mock_spotify_050
+Florida State,ACC,FSU Fight Song,Kuersteiner/Gilstrap,1950,No,Yes,No,156,40,Yes,2,Yes,Yes,Yes,No,No,Yes,Yes,Yes,No,8,mock_spotify_051
+Miami,ACC,Miami U Fight Song,Unknown,1953,No,Yes,No,148,38,Yes,1,Yes,Yes,Yes,No,No,Yes,Yes,Yes,No,7,mock_spotify_052
+North Carolina,ACC,I'm a Tar Heel Born,Unknown,1920,No,Yes,No,126,48,Yes,1,Yes,Yes,Yes,Yes,No,Yes,Yes,No,No,7,mock_spotify_053
+NC State,ACC,Red and White,Unknown,1922,No,Yes,No,132,42,Yes,1,Yes,Yes,Yes,No,No,Yes,Yes,No,No,6,mock_spotify_054
+Virginia,ACC,The Good Old Song,Unknown,1893,No,Yes,No,118,55,Yes,1,Yes,Yes,Yes,Yes,No,Yes,Yes,No,No,7,mock_spotify_055
+Virginia Tech,ACC,Tech Triumph,Sharpe/Hunt,1919,No,Yes,No,146,44,Yes,2,Yes,Yes,Yes,No,No,Yes,Yes,No,No,7,mock_spotify_056
+Duke,ACC,Blue and White,Unknown,1929,No,Yes,No,124,40,Yes,1,Yes,Yes,Yes,No,No,Yes,Yes,No,No,6,mock_spotify_057
+Wake Forest,ACC,O Here's to Wake Forest,Unknown,1926,No,Yes,No,128,45,Yes,1,Yes,Yes,Yes,No,No,Yes,Yes,No,No,6,mock_spotify_058
+Louisville,ACC,Fight UofL,Unknown,1959,No,Yes,No,138,42,Yes,1,Yes,Yes,Yes,No,No,Yes,Yes,No,No,6,mock_spotify_059
+Pittsburgh,ACC,Hail to Pitt,Vilsack/Dougherty,1910,No,Yes,No,126,48,Yes,2,Yes,Yes,Yes,No,No,Yes,Yes,No,No,7,mock_spotify_060
+Syracuse,ACC,Down the Field,Unknown,1912,No,Yes,No,130,40,Yes,1,Yes,Yes,Yes,No,No,Yes,Yes,No,No,6,mock_spotify_061
+Boston College,ACC,For Boston,Fitzgerald/Campion,1885,No,Yes,No,116,52,Yes,1,Yes,Yes,Yes,No,No,Yes,Yes,No,No,6,mock_spotify_062
+Georgia Tech,ACC,Ramblin Wreck,Unknown,1908,No,Yes,No,142,62,Yes,2,Yes,Yes,Yes,Yes,Yes,No,No,No,Yes,7,mock_spotify_063
+Notre Dame,Independent,Notre Dame Victory March,Shea Brothers,1908,Yes,Yes,No,138,48,Yes,3,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,No,10,mock_spotify_064
+Army,Independent,On Brave Old Army Team,Egner/Daly,1911,No,Yes,No,132,45,Yes,2,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,No,9,mock_spotify_065
